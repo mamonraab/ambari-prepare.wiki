@@ -44,3 +44,11 @@ ambari-agent start
 
 The agent registers with the Server on start. 
 
+
+Note:- these script built to simple the installtion of ambari server for local enviroment
+so even if you use its in  real enviroment delet its after instlation   why ? just for security reason
+
+also i will keep its update to fix any  ambari installtion issue so  once you need help just email me and
+i will help you
+you can found me on 
+https://www.linkedin.com/in/mamon-rasool-88aa4a40/
